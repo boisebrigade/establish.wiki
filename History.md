@@ -1,5 +1,3 @@
-# History
-
 In mid-2017, the Boise Brigade formed a partnership with JANNUS, a not-for-profit health and human services organization, and the Idaho Office of Refugees, to address concerns that they had involving the dissemination of information to their clients. After a discovery phase, two primary levels of information were identified as necessary to address:
 
 1. **Community resources**. It's important these be kept current, but they were only being passively updated. Examples of this category are legal aid, food banks, and other sources of reliable support.

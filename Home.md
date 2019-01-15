@@ -1,10 +1,8 @@
-# Overview
-
 This repository houses two projects, one of which is built upon the other. **Establish** is a project started by the Boise Brigade of Code for America with the goal of supplying important and time-sensitive information to the refugee community in the Boise, Idaho area. 
 
 While researching the project, we soon dicovered that the Boise School District maintains a publication which incorporates a majority of the information we hoped to share. There was only one problem: all of the information lived in a text document. This meant we would have to extract the unstructured data and transpose them into a tabluar format for import into ths database.
 
-# Structure
+## Structure
 
 **Establish App** is an app that is independent of the **Self-Rescue Manual**. However, Establish App shares many categories/entries with the Self-Rescue Manual, and when the SRM is updated, the Establish App will automatically update the shared resources between the two. 
 
