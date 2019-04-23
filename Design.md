@@ -59,7 +59,9 @@
 
 ## Admin
 
-1. As an admin, I want to be able to selectively add resources from the SRM, and then be able to re-categorize them into the Establish-specific categories. For example, I want to include the _Boise Schools—Children's Free Dental Clinic_ resource from the _Dental_ category of the SRM, but put in under the _Health_ category in the Establish App. 
+1. As an admin, I want to be able to selectively add resources from the SRM, and then be able to re-categorize them into the Establish-specific categories.
+
+For example, I want to include the _Boise Schools—Children's Free Dental Clinic_ resource from the _Dental_ category of the SRM, but put it under the _Health_ category in the Establish App. 
 
 # Supported fields
 
